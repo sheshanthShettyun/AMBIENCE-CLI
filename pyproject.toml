@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "prompt-ambient"
+version = "0.1.0"
+description = "Generate ambient audio from text prompts using ACE-Step"
+requires-python = ">=3.11"
+dependencies = [
+    "sounddevice>=0.4",
+    "soundfile>=0.12",
+    "typer>=0.9",
+    "rich>=13.0",
+    "textual>=1.0",
+    "numpy>=1.24",
+]
+
+[project.scripts]
+ambient = "ambient.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ambient"]

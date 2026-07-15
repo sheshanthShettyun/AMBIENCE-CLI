@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+*.egg
+.DS_Store
+*.wav
+generated/
+ACE-Step-1.5/
